@@ -22,6 +22,11 @@ A pixel-art engineer spider (hood, headphones, round glasses) for Hermes Agent p
 | 計画完了 | jumping |
 | エラー | failed |
 
+## 動作確認
+
+- Hermes Agent（デスクトップ）で動作確認済みです。
+- ChatGPT / Codex のペット形式（1536 x 1872、8 x 9）と同じアトラスですが、そちらでの動作は未確認です。
+
 ## インストール
 
 ```sh
