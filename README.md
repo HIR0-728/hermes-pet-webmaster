@@ -25,7 +25,17 @@ A pixel-art engineer spider (hood, headphones, round glasses) for Hermes Agent p
 ## 動作確認
 
 - Hermes Agent（デスクトップ）で動作確認済みです。
-- ChatGPT / Codex のペット形式（1536 x 1872、8 x 9）と同じアトラスですが、そちらでの動作は未確認です。
+- ChatGPT デスクトップアプリ（macOS）でも表示を確認済みです。ChatGPT / Codex のペット形式（1536 x 1872、8 x 9）と同じアトラスで、`pet.json` に `spriteVersionNumber` がなくても読み込まれました。
+- Codex CLI と ChatGPT web は未確認です。
+
+## ChatGPT / Codex で使う
+
+```sh
+mkdir -p ~/.codex/pets/webmaster
+cp pet.json spritesheet.png ~/.codex/pets/webmaster/
+```
+
+その後、ChatGPT アプリの設定の「Pets」で「Refresh」を押して選びます。
 
 ## インストール
 
